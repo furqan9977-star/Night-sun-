@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Night Sun LED Lights</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0b0b0b;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #150c0c;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.4rem;
+            font-weight: bold;
+            background: linear-gradient(to right, #ff4500, #ff8c00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .gallery img {
+            width: 250px;
+            border-radius: 8px;
+            border: 2px solid #444;
+            box-shadow: 0 0 20px #ff7f50;
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #ffa07a;
+        }
+        .product-info {
+            background-color: #1a1a1a;
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #ff4500;
+        }
+        .product-info h2 {
+            color: #ff7f50;
+            margin-bottom: 15px;
+        }
+        .product-info ul {
+            list-style: none;
+            padding: 0;
+        }
+        .product-info li {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .highlight {
+            color: #ffa500;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #150c0c;
+            color: #444;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+        @media(max-width: 720px) {
+            .gallery {
+                justify-content: center;
+            }
+            .gallery img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>Night Sun LED Lights</header>
+    <div class="container">
+        <section class="gallery">
+            <img src="https://i.imgur.com/1ZQZ1Zm.jpg" alt="Warm White LED Lights" />
+            <img src="https://i.imgur.com/Xf9sdUZ.jpg" alt="LED Lights with Adapter" />
+            <img src="https://i.imgur.com/PUF5Tvn.jpg" alt="Blue LED Lights close-up" />
+            <img src="https://i.imgur.com/YfChMbI.jpg" alt="Blue LED Lights illuminated" />
+            <img src="https://i.imgur.com/P6P4oNT.jpg" alt="Green LED Lights" />
+            <img src="https://i.imgur.com/7LqfXvj.jpg" alt="LED Lights packed in yellow bag" />
+        </section>
+
+        <section class="product-info">
+            <h2>Product Features</h2>
+            <ul>
+                <li><span class="highlight">Colour:</span> Warm White</li>
+                <li><span class="highlight">Bulb Count:</span> 300 LED Bulbs</li>
+                <li><span class="highlight">Length:</span> 40 Feet</li>
+                <li><span class="highlight">Quality:</span> Best Quality Product</li>
+            </ul>
+        </section>
+    </div>
+    <footer>
+        &copy; 2024 Night Sun LED Lights. All rights reserved.
+    </footer>
+</body>
+</html>
